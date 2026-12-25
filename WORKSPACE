@@ -54,9 +54,9 @@ http_archive(
 
 http_archive(
     name = "google_bazel_common",
-    sha256 = "df9e8a47f86866ddd90bddb39954c279250121de73dafe222aeaab22f0939ca4",
-    strip_prefix = "bazel-common-9f8175287d46cdd21accb4b504a612b44c0f0564",
-    url = "https://github.com/google/bazel-common/archive/9f8175287d46cdd21accb4b504a612b44c0f0564.tar.gz",
+    sha256 = "08dc0694699ac0df5cb4d16039307869c473373b6e3ed4f29539fcb33a3e2abc",
+    strip_prefix = "bazel-common-928fe77f7a483c67513bc72ad9ffef1a0b80b646",
+    url = "https://github.com/google/bazel-common/archive/928fe77f7a483c67513bc72ad9ffef1a0b80b646.tar.gz",
 )
 
 # ---
